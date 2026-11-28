@@ -90,9 +90,16 @@
     ["notification center.png", "Notification Center", "Keep notifications together and easy to review.", "System"],
     ["setting battery.png", "Battery Settings", "Check battery information and power preferences.", "System"],
     ["setting-Day Progress.png", "Day Progress", "See how your day is unfolding at a glance.", "Productivity"],
-    ["setting-Health.png", "Health Settings", "Explore wellbeing and health-related preferences.", "Productivity"]
-  ].map(([file, heading, description, category]) => ({
-    ...assetUrls(file),
+    ["setting-Health.png", "Health Settings", "Explore wellbeing and health-related preferences.", "Productivity"],
+    ["arlo-one-piece-feature-1.webp", "Gear Five on the Grand Line", "Bring the One Piece Edition’s bold pirate-world desktop theme to your ARLO OS setup.", "One Piece Edition", "/images/arlo-one-piece-feature-1.webp"],
+    ["arlo-one-piece-feature-2.webp", "A Swordsman’s Journey", "Explore a moonlit city wallpaper and character-inspired desktop presentation.", "One Piece Edition", "/images/arlo-one-piece-feature-2.webp"],
+    ["arlo-one-piece-feature-3.webp", "Make the Desktop Your Own", "See the themed desktop alongside ARLO OS settings for a personalized setup.", "One Piece Edition", "/images/arlo-one-piece-feature-3.webp"],
+    ["arlo-one-piece-feature-4.webp", "A Crew Across the Grand Line", "A character-focused desktop scene from the ARLO OS One Piece Edition.", "One Piece Edition", "/images/arlo-one-piece-feature-4.webp"],
+    ["arlo-one-piece-feature-5.webp", "A New World at Night", "Bring a cinematic city-at-night scene to your themed ARLO OS desktop.", "One Piece Edition", "/images/arlo-one-piece-feature-5.webp"],
+    ["arlo-one-piece-feature-6.webp", "Under the Open Sky", "Set sail with a vivid ocean-inspired wallpaper and One Piece character scene.", "One Piece Edition", "/images/arlo-one-piece-feature-6.webp"],
+    ["arlo-one-piece-feature-7.webp", "A Quiet Moment on the Grand Line", "A character-led wallpaper that gives the desktop a calmer pirate-world feel.", "One Piece Edition", "/images/arlo-one-piece-feature-7.webp"]
+  ].map(([file, heading, description, category, directSrc]) => ({
+    ...(directSrc ? { src: directSrc, srcSet: "" } : assetUrls(file)),
     heading,
     description,
     category
