@@ -36,8 +36,8 @@ export const metadata = {
     url: "/",
     images: [
       {
-        url: "/images/Screenshot%20%28439%29.png",
-        alt: "ARLO OS desktop environment and workspace"
+        url: "/images/arlo-os-social-preview.webp",
+        alt: "ARLO OS homepage with its customizable desktop experience"
       }
     ],
     locale: "en_IN"
@@ -47,7 +47,7 @@ export const metadata = {
     title: "ARLO OS for Windows and macOS | Custom Desktop Environment",
     description:
       "ARLO OS is a customizable desktop app for Windows and macOS, with productivity tools, virtual workspaces, developer utilities, and optional Ghost AI.",
-    images: ["/images/Screenshot%20%28439%29.png"]
+    images: ["/images/arlo-os-social-preview.webp"]
   },
   icons: {
     icon: {
