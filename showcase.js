@@ -278,8 +278,8 @@
 
     const iframe = document.createElement("iframe");
     iframe.className = "youtube-player";
-    iframe.src = "https://www.youtube-nocookie.com/embed/wGCRAupDEvA?autoplay=1&playsinline=1&rel=0";
-    iframe.title = "ARLO OS | A Smarter Cross-Platform Desktop Powered by AI";
+    iframe.src = "https://www.youtube-nocookie.com/embed/yeRY6UAKkiA?autoplay=1&playsinline=1&rel=0";
+    iframe.title = "ARLO OS product walkthrough";
     iframe.loading = "eager";
     iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
     iframe.allowFullscreen = true;

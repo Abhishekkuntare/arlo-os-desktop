@@ -5,7 +5,7 @@
   "scripts": {
     "prepare:next": "node scripts/prepare-next.mjs",
     "predev": "npm run prepare:next",
-    "dev": "next dev",
+    "dev": "node scripts/dev.mjs",
     "prebuild": "npm run prepare:next",
     "build": "next build",
     "start": "next start"
