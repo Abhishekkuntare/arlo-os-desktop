@@ -7,7 +7,8 @@ export const runtime = "nodejs";
 
 const availableDownloads = new Set([
   "ARLO-OS-Setup.exe",
-  "ARLO-OS-1.19.0-mac-universal.dmg"
+  "arlo-os-macos-main-4.zip",
+  "arlo-os-linux-v1.24.1.zip"
 ]);
 
 export async function GET(_request, { params }) {

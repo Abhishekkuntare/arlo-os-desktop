@@ -938,20 +938,20 @@ em {
 
 }
 
-.button.macos-download-button {
+.button.platform-download-button {
 
   border-color:
-    rgba(233, 237, 248, .2);
+    rgba(255, 255, 255, .76);
 
   color:
-    #f5f6fb;
+    #111521;
 
   background:
-    linear-gradient(140deg, rgba(28, 30, 39, .96), rgba(54, 58, 72, .9));
+    linear-gradient(180deg, #ffffff, #e1e6f0);
 
   box-shadow:
-    0 16px 38px rgba(0, 0, 0, .3),
-    inset 0 1px rgba(255, 255, 255, .09);
+    0 20px 50px rgba(0, 0, 0, .32),
+    inset 0 1px rgba(255, 255, 255, .92);
 
   transition:
     border-color .25s ease,
@@ -960,23 +960,23 @@ em {
 
 }
 
-.button.macos-download-button:hover,
-.button.macos-download-button:focus-visible {
+.button.platform-download-button:hover,
+.button.platform-download-button:focus-visible {
 
   border-color:
-    rgba(233, 237, 248, .48);
+    #ffffff;
 
   background:
-    linear-gradient(140deg, rgba(43, 46, 58, .98), rgba(66, 71, 88, .96));
+    linear-gradient(180deg, #ffffff, #f0f3f9);
 
   box-shadow:
-    0 20px 46px rgba(0, 0, 0, .38),
-    0 0 28px rgba(188, 198, 230, .12),
-    inset 0 1px rgba(255, 255, 255, .14);
+    0 24px 54px rgba(0, 0, 0, .38),
+    0 0 28px rgba(188, 198, 230, .16),
+    inset 0 1px rgba(255, 255, 255, .98);
 
 }
 
-.button.macos-download-button:focus-visible {
+.button.platform-download-button:focus-visible {
 
   outline:
     2px solid #cbd4ff;
@@ -986,23 +986,42 @@ em {
 
 }
 
-.button.macos-download-button .macos-icon {
+.button.platform-download-button .platform-icon {
 
   width:
-    36px;
+    40px;
 
   height:
-    36px;
+    40px;
 
   color:
-    #f5f6fb;
+    #111521;
 
   background:
-    rgba(255, 255, 255, .1);
+    rgba(255, 255, 255, .8);
+
+  overflow:
+    hidden;
+
+  border-radius:
+    12px;
+
+  box-shadow:
+    inset 0 0 0 1px rgba(17, 21, 33, .08);
 
 }
 
-.button.macos-download-button .macos-icon svg {
+.button.platform-download-button .linux-icon {
+
+  background:
+    #ffffff;
+
+  box-shadow:
+    inset 0 0 0 1px rgba(17, 21, 33, .12);
+
+}
+
+.button.platform-download-button .platform-icon svg {
 
   width:
     20px;
@@ -1018,14 +1037,50 @@ em {
 
 }
 
-.button.macos-download-button:hover .macos-icon svg {
+.button.platform-download-button .platform-icon img {
 
-  transform:
-    scale(1.1) rotate(-5deg);
+  width:
+    36px;
+
+  height:
+    36px;
+
+  object-fit:
+    contain;
+
+  transition:
+    transform .25s ease;
 
 }
 
-.button.macos-download-button .button-arrow {
+.button.platform-download-button:hover .platform-icon svg,
+.button.platform-download-button:hover .platform-icon img {
+
+  transform:
+    scale(1.08);
+
+}
+
+.button.platform-download-button .button-text small {
+
+  color:
+    #4f5868;
+
+  font-size:
+    10px;
+
+  font-weight:
+    600;
+
+  line-height:
+    1.35;
+
+  opacity:
+    1;
+
+}
+
+.button.platform-download-button .button-arrow {
 
   transition:
     opacity .25s ease,
@@ -1033,7 +1088,7 @@ em {
 
 }
 
-.button.macos-download-button:hover .button-arrow {
+.button.platform-download-button:hover .button-arrow {
 
   opacity:
     1;
@@ -5174,8 +5229,9 @@ footer {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .button.macos-download-button .macos-icon svg,
-  .button.macos-download-button .button-arrow {
+  .button.platform-download-button .platform-icon svg,
+  .button.platform-download-button .platform-icon img,
+  .button.platform-download-button .button-arrow {
     transition: none;
   }
 }

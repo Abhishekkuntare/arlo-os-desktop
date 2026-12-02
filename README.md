@@ -1,9 +1,9 @@
 # ARLO OS
 
-### A modern, open-source desktop environment for Windows and macOS.
+### A modern, open-source desktop environment for Windows, macOS, and Linux.
 
 ARLO OS is an open-source desktop application designed to provide a modern,
-customizable and immersive desktop experience on Windows and macOS. Available
+customizable and immersive desktop experience on Windows, macOS, and Linux. Available
 features vary by platform.
 
 The project combines a familiar desktop workflow with a responsive interface, built-in applications, productivity tools, system utilities and a strong focus on visual design and user experience.
@@ -251,10 +251,14 @@ npm run build
 npm run start
 ```
 
-The Windows installer and macOS universal DMG are served from the local
-`downloads/` folder when present. Installer files are not part of this
-website's tracked source, so deployments must stage both files in the server's
-`downloads/` folder for the same-site download URLs to work.
+The Windows installer is served from the local `downloads/` folder when
+present. Installer files are not part of this website's tracked source, so
+deployments using the same-site Windows download URL must stage
+`ARLO-OS-Setup.exe` in the server's `downloads/` folder. The macOS and Linux
+buttons link to the ARLO OS files page on SourceForge, where their release ZIPs
+should be published. The macOS ZIP contains the installer DMG. The Linux ZIP
+contains x64 AppImage and Debian packages; users should extract it and choose
+the package for their system.
 
 ### Requirements
 
