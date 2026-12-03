@@ -5366,6 +5366,14 @@ body.arlo-pirate-theme .hero-eyebrow .status-dot {
   inset: 0;
 }
 
+.arlo-loading-screen__picture {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
 .arlo-loading-screen__backdrop {
   background: url("/images/arlo-pirate-loading-poster.webp") center / cover no-repeat;
   filter: blur(24px) brightness(.42) saturate(.8);
@@ -5374,7 +5382,6 @@ body.arlo-pirate-theme .hero-eyebrow .status-dot {
 
 .arlo-loading-screen__poster {
   position: relative;
-  z-index: 1;
   display: block;
   width: 100%;
   height: 100%;
@@ -6179,6 +6186,19 @@ body.arlo-pirate-theme .hero-eyebrow .status-dot {
     flex-basis: 38px;
     width: 38px;
     height: 38px;
+  }
+}
+
+@media (max-width: 650px) and (orientation: portrait) {
+  .arlo-loading-screen__backdrop {
+    background-image: url("/images/arlo-pirate-loading-poster-mobile.webp");
+  }
+
+  .arlo-loading-screen__poster {
+    object-fit: contain;
+    object-position: center;
+    animation: none;
+    transform: none;
   }
 }
 

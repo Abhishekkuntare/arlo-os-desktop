@@ -99,12 +99,19 @@
 
   <dialog class="arlo-loading-screen" id="arlo-loading-screen" open aria-labelledby="arlo-loading-screen-title">
     <div class="arlo-loading-screen__backdrop" aria-hidden="true"></div>
-    <img
-      class="arlo-loading-screen__poster"
-      src="/images/arlo-pirate-loading-poster.webp"
-      alt="ARLO OS and One Piece Straw Hat crew promotional poster"
-      fetchpriority="high"
-    >
+    <picture class="arlo-loading-screen__picture">
+      <source
+        media="(max-width: 650px) and (orientation: portrait)"
+        srcset="/images/arlo-pirate-loading-poster-mobile.webp"
+        type="image/webp"
+      >
+      <img
+        class="arlo-loading-screen__poster"
+        src="/images/arlo-pirate-loading-poster.webp"
+        alt="ARLO OS and One Piece Straw Hat crew promotional poster"
+        fetchpriority="high"
+      >
+    </picture>
     <div class="arlo-loading-screen__shade" aria-hidden="true"></div>
     <button class="arlo-loading-screen__skip" type="button" data-loading-screen-skip>
       Skip intro <span aria-hidden="true">×</span>
