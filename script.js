@@ -6,33 +6,35 @@
 
   const loadingScreen = document.getElementById("arlo-loading-screen");
 
-  if (loadingScreen) {
+  if (loadingScreen && !window.location.hash) {
     const reducedMotion = window.matchMedia(
       "(prefers-reduced-motion: reduce)"
     );
-    let dismissTimer = 0;
-    let fadeTimer = 0;
+    const loadingScreenSeen = window.sessionStorage.getItem("arlo-loading-screen-seen");
 
-    const dismissLoadingScreen = () => {
-      window.clearTimeout(dismissTimer);
-      window.clearTimeout(fadeTimer);
-      if (loadingScreen.open) {
-        loadingScreen.close();
-      }
-    };
+    if (!loadingScreenSeen) {
+      let dismissTimer = 0;
+      let fadeTimer = 0;
+      window.sessionStorage.setItem("arlo-loading-screen-seen", "true");
 
-    loadingScreen.addEventListener("close", () => {
-      window.clearTimeout(dismissTimer);
-      window.clearTimeout(fadeTimer);
-    });
+      const dismissLoadingScreen = () => {
+        window.clearTimeout(dismissTimer);
+        window.clearTimeout(fadeTimer);
+        if (loadingScreen.open) {
+          loadingScreen.close();
+        }
+      };
 
-    loadingScreen.querySelector("[data-loading-screen-skip]")?.addEventListener(
-      "click",
-      dismissLoadingScreen
-    );
+      loadingScreen.addEventListener("close", () => {
+        window.clearTimeout(dismissTimer);
+        window.clearTimeout(fadeTimer);
+      });
 
-    if (loadingScreen.open) {
-      loadingScreen.removeAttribute("open");
+      loadingScreen.querySelector("[data-loading-screen-skip]")?.addEventListener(
+        "click",
+        dismissLoadingScreen
+      );
+
       loadingScreen.showModal();
       if (reducedMotion.matches) {
         dismissTimer = window.setTimeout(dismissLoadingScreen, 5000);
@@ -1327,6 +1329,14 @@
 (() => {
   "use strict";
 
+  const celebrationSeenKey = "arlo-celebration-seen";
+  if (document.querySelector(".arlo-deck-section")) {
+    window.sessionStorage.setItem(celebrationSeenKey, "true");
+    return;
+  }
+  if (window.sessionStorage.getItem(celebrationSeenKey)) return;
+  window.sessionStorage.setItem(celebrationSeenKey, "true");
+
   const reducedMotion = window.matchMedia(
     "(prefers-reduced-motion: reduce)"
   ).matches;
@@ -1402,7 +1412,7 @@
   toast.innerHTML = `
     <span class="arlo-celebration__spark" aria-hidden="true">✦</span>
     <div class="arlo-celebration__message">
-      <strong>1,501 downloads and counting!</strong>
+      <strong>2,227 downloads and counting!</strong>
       <span>Thanks for being part of the ARLO OS journey.</span>
     </div>
     <button class="arlo-celebration__close" type="button" aria-label="Dismiss celebration">×</button>

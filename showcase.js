@@ -612,3 +612,107 @@
 
   observer.observe(section);
 })();
+
+(() => {
+  "use strict";
+
+  const section = document.querySelector(".edition-characters");
+  if (!section) return;
+
+  const cards = Array.from(section.querySelectorAll("[data-edition-card]"));
+  const filters = Array.from(section.querySelectorAll("[data-edition-filter]"));
+  const status = section.querySelector("#edition-characters-status");
+  const viewer = document.createElement("dialog");
+  viewer.className = "edition-image-viewer";
+  viewer.setAttribute("aria-label", "Edition artwork preview");
+
+  const closeButton = document.createElement("button");
+  closeButton.type = "button";
+  closeButton.className = "edition-image-viewer__close";
+  closeButton.setAttribute("aria-label", "Close image preview");
+  closeButton.textContent = "×";
+
+  const figure = document.createElement("figure");
+  figure.className = "edition-image-viewer__figure";
+  const viewerImage = document.createElement("img");
+  const caption = document.createElement("figcaption");
+  caption.className = "edition-image-viewer__caption";
+  figure.append(viewerImage, caption);
+  viewer.append(closeButton, figure);
+  document.body.append(viewer);
+
+  let opener = null;
+  viewer.addEventListener("keydown", event => {
+    if (event.key === "Escape") {
+      event.preventDefault();
+      event.stopPropagation();
+      viewer.close();
+    }
+  });
+  closeButton.addEventListener("click", () => viewer.close());
+  viewer.addEventListener("click", event => {
+    if (event.target === viewer) viewer.close();
+  });
+  viewer.addEventListener("close", () => opener?.focus());
+
+  cards.forEach(card => {
+    const image = card.querySelector(".edition-character-card__art img");
+    const artwork = card.querySelector(".edition-character-card__art");
+    if (!image || !artwork) return;
+
+    const trigger = document.createElement("button");
+    trigger.type = "button";
+    trigger.className = "edition-character-card__image-trigger";
+    trigger.setAttribute("aria-label", `View larger image: ${image.alt}`);
+    image.parentNode.insertBefore(trigger, image);
+    trigger.append(image);
+    trigger.addEventListener("click", () => {
+      opener = trigger;
+      viewerImage.src = image.currentSrc || image.src;
+      viewerImage.alt = image.alt;
+      caption.textContent = card.querySelector("h3")?.textContent.trim() || image.alt;
+      viewer.showModal();
+      closeButton.focus();
+    });
+  });
+
+  const summaries = {
+    all: `Showing all ${cards.length} characters`,
+    "one-piece": `Showing ${cards.filter(card => card.dataset.edition === "one-piece").length} One Piece characters`,
+    showspeed: `Showing ${cards.filter(card => card.dataset.edition === "showspeed").length} ShowSpeed characters`
+  };
+
+  filters.forEach(button => {
+    button.addEventListener("click", () => {
+      const edition = button.dataset.editionFilter;
+      cards.forEach(card => {
+        card.hidden = edition !== "all" && card.dataset.edition !== edition;
+      });
+      filters.forEach(filter => {
+        filter.setAttribute(
+          "aria-pressed",
+          String(filter === button)
+        );
+      });
+      if (status) status.textContent = summaries[edition];
+    });
+  });
+
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const finePointer = window.matchMedia("(pointer: fine)").matches;
+  if (!reducedMotion && finePointer) {
+    cards.forEach(card => {
+      card.addEventListener("pointermove", event => {
+        const bounds = card.getBoundingClientRect();
+        const x = (event.clientX - bounds.left) / bounds.width;
+        const y = (event.clientY - bounds.top) / bounds.height;
+        card.style.setProperty("--character-rotate-x", `${((0.5 - y) * 7).toFixed(2)}deg`);
+        card.style.setProperty("--character-rotate-y", `${((x - 0.5) * 9).toFixed(2)}deg`);
+      });
+      card.addEventListener("pointerleave", () => {
+        card.style.removeProperty("--character-rotate-x");
+        card.style.removeProperty("--character-rotate-y");
+      });
+    });
+  }
+})();

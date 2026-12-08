@@ -17,6 +17,9 @@ if (!bodyMatch) {
 const sourceMarkup = bodyMatch[1].replace(
   /\s*<script\b(?=[^>]*\bsrc=["'][^"']*(?:script|showcase)\.js["'])[^>]*>\s*<\/script>/gi,
   ""
+).replace(
+  /<section class="arlo-deck-section" id="arlo-deck"[\s\S]*?<\/section>/i,
+  ""
 );
 const siteMarkup = sourceMarkup.replace(
   /<img\b[^>]*>/gi,

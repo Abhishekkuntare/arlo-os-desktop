@@ -616,7 +616,7 @@ em {
   margin: auto;
 
   padding:
-    105px 0 25px;
+    40px 0 25px;
 
   text-align: center;
 
@@ -5375,7 +5375,7 @@ body.arlo-pirate-theme .hero-eyebrow .status-dot {
 }
 
 .arlo-loading-screen__backdrop {
-  background: url("/images/arlo-pirate-loading-poster.webp") center / cover no-repeat;
+  background: url("/images/arlo-starting-image.png") center / cover no-repeat;
   filter: blur(24px) brightness(.42) saturate(.8);
   transform: scale(1.08);
 }
@@ -5400,7 +5400,7 @@ body.arlo-pirate-theme .hero-eyebrow .status-dot {
 .arlo-loading-screen__skip {
   position: absolute;
   z-index: 3;
-  top: max(22px, env(safe-area-inset-top));
+  bottom: max(24px, env(safe-area-inset-bottom));
   right: max(24px, env(safe-area-inset-right));
   display: inline-flex;
   align-items: center;
@@ -6069,6 +6069,7 @@ body.arlo-pirate-theme .hero-eyebrow .status-dot {
 @media (max-width: 480px) {
   .arlo-loading-screen__skip {
     top: max(15px, env(safe-area-inset-top));
+    bottom: auto;
     right: max(15px, env(safe-area-inset-right));
     min-height: 38px;
     font-size: 11px;
@@ -6189,9 +6190,15 @@ body.arlo-pirate-theme .hero-eyebrow .status-dot {
   }
 }
 
-@media (max-width: 650px) and (orientation: portrait) {
+@media (max-width: 650px) {
+  .arlo-loading-screen__skip {
+    top: max(15px, env(safe-area-inset-top));
+    bottom: auto;
+    right: max(15px, env(safe-area-inset-right));
+  }
+
   .arlo-loading-screen__backdrop {
-    background-image: url("/images/arlo-pirate-loading-poster-mobile.webp");
+    background-image: url("/images/arlo-starting-image-mobile.png");
   }
 
   .arlo-loading-screen__poster {

@@ -97,18 +97,18 @@
 
 <body class="arlo-pirate-theme">
 
-  <dialog class="arlo-loading-screen" id="arlo-loading-screen" open aria-labelledby="arlo-loading-screen-title">
+  <dialog class="arlo-loading-screen" id="arlo-loading-screen" aria-labelledby="arlo-loading-screen-title">
     <div class="arlo-loading-screen__backdrop" aria-hidden="true"></div>
     <picture class="arlo-loading-screen__picture">
       <source
-        media="(max-width: 650px) and (orientation: portrait)"
-        srcset="/images/arlo-pirate-loading-poster-mobile.webp"
-        type="image/webp"
+        media="(min-width: 651px)"
+        srcset="/images/arlo-starting-image.png"
+        type="image/png"
       >
       <img
         class="arlo-loading-screen__poster"
-        src="/images/arlo-pirate-loading-poster.webp"
-        alt="ARLO OS and One Piece Straw Hat crew promotional poster"
+        src="/images/arlo-starting-image-mobile.png"
+        alt="ARLO OS and ShowSpeed Fortnite promotional artwork"
         fetchpriority="high"
       >
     </picture>
@@ -117,7 +117,7 @@
       Skip intro <span aria-hidden="true">×</span>
     </button>
     <div class="arlo-loading-screen__message">
-      <span class="arlo-loading-screen__eyebrow">ARLO OS × ONE PIECE EDITION</span>
+      <span class="arlo-loading-screen__eyebrow">ARLO OS × ISHOWSPEED</span>
       <h1 id="arlo-loading-screen-title">A new voyage begins.</h1>
       <span class="arlo-loading-screen__status">SETTING SAIL</span>
       <div class="arlo-loading-screen__progress" aria-hidden="true">
@@ -166,7 +166,11 @@
         Showcase
       </a>
 
-      <a href="#arlo-deck">
+      <a href="#edition-characters">
+        Characters
+      </a>
+
+      <a href="/arlo-deck">
         ARLO Deck
       </a>
 
@@ -184,10 +188,6 @@
 
       <a href="#download">
         Download
-      </a>
-
-      <a href="#faq">
-        FAQ
       </a>
 
       <a class="nav-store" href="https://apps.microsoft.com/store/detail/9NN6LSN1KSZF?cid=DevShareMCLPCS" target="_blank" rel="noopener noreferrer">
@@ -239,7 +239,11 @@
       Showcase
     </a>
 
-    <a href="#arlo-deck">
+    <a href="#edition-characters">
+      Characters
+    </a>
+
+    <a href="/arlo-deck">
       ARLO Deck
     </a>
 
@@ -261,10 +265,6 @@
 
     <a href="#download">
       Download
-    </a>
-
-    <a href="#faq">
-      FAQ
     </a>
 
     <a href="https://apps.microsoft.com/store/detail/9NN6LSN1KSZF?cid=DevShareMCLPCS" target="_blank" rel="noopener noreferrer">
@@ -464,42 +464,62 @@
   <div class="desktop-stage">
     <section class="arlo-pirate-showcase" aria-labelledby="arlo-pirate-showcase-title">
       <div class="arlo-pirate-showcase__topbar">
-        <span class="arlo-pirate-showcase__brand"><span>ARLO OS</span><i aria-hidden="true">×</i> ONE PIECE EDITION</span>
-        <span class="arlo-pirate-showcase__edition">5 SLIDES · ONE ADVENTURE</span>
+        <span class="arlo-pirate-showcase__brand"><span>ARLO OS</span><i aria-hidden="true">×</i>ONE PIECE | SPEED</span>
+        <span class="arlo-pirate-showcase__edition">9 SLIDES · TWO ADVENTURES</span>
       </div>
 
-      <section class="arlo-pirate-carousel" aria-label="ARLO OS and One Piece edition highlights" aria-roledescription="carousel">
+      <section class="arlo-pirate-carousel" aria-label="ARLO OS featured edition highlights" aria-roledescription="carousel">
         <div class="arlo-pirate-carousel__slides" aria-live="off">
-          <article class="arlo-pirate-carousel__slide is-active" style="--slide-image: url('/images/arlo-pirate-edition-slide-1.webp')" role="group" aria-roledescription="slide" aria-label="1 of 5" aria-hidden="false">
+          <article class="arlo-pirate-carousel__slide is-active" style="--slide-image: url('/images/arlo-pirate-edition-slide-1.webp')" role="group" aria-roledescription="slide" aria-label="1 of 9" aria-hidden="false">
             <img src="/images/arlo-pirate-edition-slide-1.webp" alt="The ARLO OS crew together at sunset" fetchpriority="high">
             <div class="arlo-pirate-carousel__caption"><span>THE CREW</span><h2>The adventure starts with the crew.</h2></div>
           </article>
-          <article class="arlo-pirate-carousel__slide" style="--slide-image: url('/images/arlo-pirate-edition-slide-2.webp')" role="group" aria-roledescription="slide" aria-label="2 of 5" aria-hidden="true">
+          <article class="arlo-pirate-carousel__slide" style="--slide-image: url('/images/arlo-pirate-edition-slide-2.webp')" role="group" aria-roledescription="slide" aria-label="2 of 9" aria-hidden="true">
             <img src="/images/arlo-pirate-edition-slide-2.webp" alt="A colorful One Piece crew gathered around the ARLO OS edition artwork" loading="lazy">
             <div class="arlo-pirate-carousel__caption"><span>THE ADVENTURE</span><h2>Set sail for something legendary.</h2></div>
           </article>
-          <article class="arlo-pirate-carousel__slide" style="--slide-image: url('/images/arlo-pirate-edition-slide-3.webp')" role="group" aria-roledescription="slide" aria-label="3 of 5" aria-hidden="true">
+          <article class="arlo-pirate-carousel__slide" style="--slide-image: url('/images/arlo-pirate-edition-slide-3.webp')" role="group" aria-roledescription="slide" aria-label="3 of 9" aria-hidden="true">
             <img src="/images/arlo-pirate-edition-slide-3.webp" alt="A pirate crew setting out toward the ARLO OS edition ship" loading="lazy">
             <div class="arlo-pirate-carousel__caption"><span>YOUR DESTINATION</span><h2>Your desktop. Your next adventure.</h2></div>
           </article>
-          <article class="arlo-pirate-carousel__slide" style="--slide-image: url('/images/arlo-pirate-edition-slide-4.webp')" role="group" aria-roledescription="slide" aria-label="4 of 5" aria-hidden="true">
+          <article class="arlo-pirate-carousel__slide" style="--slide-image: url('/images/arlo-pirate-edition-slide-4.webp')" role="group" aria-roledescription="slide" aria-label="4 of 9" aria-hidden="true">
             <img src="/images/arlo-pirate-edition-slide-4.webp" alt="A pirate captain and ship ready to begin a new journey" loading="lazy">
             <div class="arlo-pirate-carousel__caption"><span>THE OPEN SEA</span><h2>Make room for a new world.</h2></div>
           </article>
-          <article class="arlo-pirate-carousel__slide" style="--slide-image: url('/images/arlo-pirate-edition-slide-5.webp')" role="group" aria-roledescription="slide" aria-label="5 of 5" aria-hidden="true">
+          <article class="arlo-pirate-carousel__slide" style="--slide-image: url('/images/arlo-pirate-edition-slide-5.webp')" role="group" aria-roledescription="slide" aria-label="5 of 9" aria-hidden="true">
             <img src="/images/arlo-pirate-edition-slide-5.webp" alt="ARLO OS and One Piece edition crew with themed desktop items" loading="lazy">
             <div class="arlo-pirate-carousel__caption"><span>THE EDITION</span><h2>One crew. One remarkable experience.</h2></div>
+          </article>
+          <article class="arlo-pirate-carousel__slide" style="--slide-image: url('/images/showspeed-speed-in-arlo-os.png')" role="group" aria-roledescription="slide" aria-label="6 of 9" aria-hidden="true">
+            <img src="/images/showspeed-speed-in-arlo-os.png" alt="Anime-style ShowSpeed character with the words Speed in the ARLO OS" loading="lazy">
+            <div class="arlo-pirate-carousel__caption"><span>MEET THE CREATOR</span><h2>Speed brings a bold new look to ARLO OS.</h2></div>
+          </article>
+          <article class="arlo-pirate-carousel__slide" style="--slide-image: url('/images/arlo-showspeed-anime-poster.png')" role="group" aria-roledescription="slide" aria-label="7 of 9" aria-hidden="true">
+            <img src="/images/arlo-showspeed-anime-poster.png" alt="ARLO OS and ShowSpeed anime-style poster" loading="lazy">
+            <div class="arlo-pirate-carousel__caption"><span>THE ISHOWSPEED EDITION</span><h2>A new style for your desktop.</h2></div>
+          </article>
+          <article class="arlo-pirate-carousel__slide" style="--slide-image: url('/images/luffy-speed-anime-showdown.png')" role="group" aria-roledescription="slide" aria-label="8 of 9" aria-hidden="true">
+            <img src="/images/luffy-speed-anime-showdown.png" alt="Anime-inspired Luffy and Speed crossover poster for ARLO OS" loading="lazy">
+            <div class="arlo-pirate-carousel__caption"><span>THE CROSSOVER</span><h2>Two worlds. One unforgettable look.</h2></div>
+          </article>
+          <article class="arlo-pirate-carousel__slide" style="--slide-image: url('/images/arlo-showspeed-blue-poster.png')" role="group" aria-roledescription="slide" aria-label="9 of 9" aria-hidden="true">
+            <img src="/images/arlo-showspeed-blue-poster.png" alt="ARLO OS and ShowSpeed blue edition poster" loading="lazy">
+            <div class="arlo-pirate-carousel__caption"><span>THE BLUE EDITION</span><h2>Make your desktop impossible to miss.</h2></div>
           </article>
         </div>
 
         <div class="arlo-pirate-carousel__controls">
-          <span class="arlo-pirate-carousel__count" aria-live="polite"><b data-carousel-count>01</b><i>/</i>05</span>
+          <span class="arlo-pirate-carousel__count" aria-live="polite"><b data-carousel-count>01</b><i>/</i>09</span>
           <div class="arlo-pirate-carousel__dots" role="group" aria-label="Choose a carousel slide">
             <button type="button" aria-label="Go to slide 1" aria-current="true" data-carousel-dot></button>
             <button type="button" aria-label="Go to slide 2" data-carousel-dot></button>
             <button type="button" aria-label="Go to slide 3" data-carousel-dot></button>
             <button type="button" aria-label="Go to slide 4" data-carousel-dot></button>
             <button type="button" aria-label="Go to slide 5" data-carousel-dot></button>
+            <button type="button" aria-label="Go to slide 6" data-carousel-dot></button>
+            <button type="button" aria-label="Go to slide 7" data-carousel-dot></button>
+            <button type="button" aria-label="Go to slide 8" data-carousel-dot></button>
+            <button type="button" aria-label="Go to slide 9" data-carousel-dot></button>
           </div>
           <div class="arlo-pirate-carousel__actions">
             <button type="button" aria-label="Previous slide" data-carousel-previous>←</button>
@@ -511,9 +531,9 @@
 
       <footer class="arlo-pirate-showcase__footer">
         <div class="arlo-pirate-showcase__copy">
-          <span class="arlo-pirate-showcase__eyebrow">A SPECIAL CREW-UP</span>
-          <h2 id="arlo-pirate-showcase-title">ARLO OS <span aria-hidden="true">×</span> ONE PIECE</h2>
-          <p>A little more adventure for your desktop.</p>
+          <span class="arlo-pirate-showcase__eyebrow">EXPLORE THE COLLECTION</span>
+          <h2 id="arlo-pirate-showcase-title">ARLO OS <span aria-hidden="true">×</span> ONE PIECE | SPEED</h2>
+          <p>Discover themed looks for your desktop.</p>
         </div>
         <a class="arlo-pirate-showcase__enter" href="#features">
           Explore ARLO OS <span aria-hidden="true">→</span>
@@ -801,106 +821,106 @@
 
 
     <!-- ===================================================
-         INTERACTIVE OS LAB — MASTER EXPERIENCE
+         EDITION CHARACTER COLLECTION
     ==================================================== -->
-
-    <section class="os-lab" id="os-lab">
-      <div class="os-lab-bg-grid"></div>
-      <div class="os-lab-orb os-lab-orb-a"></div>
-      <div class="os-lab-orb os-lab-orb-b"></div>
-
-      <div class="os-lab-head reveal">
-        <div>
-          <div class="showcase-kicker"><span class="status-dot"></span>INTERACTIVE SYSTEM LAB</div>
-          <h2>Don’t just <em>look</em> at it.<br>Play with the OS.</h2>
-          <p>Explore an interactive ARLO OS preview — switch workspaces, open app windows, try the command palette and adjust quick controls.</p>
-        </div>
-        <div class="os-lab-shortcuts">
-          <span><kbd>Ctrl</kbd><kbd>K</kbd> Command</span>
-          <span><kbd>1</kbd><kbd>2</kbd><kbd>3</kbd> Spaces</span>
-          <span><kbd>Esc</kbd> Close</span>
-        </div>
-      </div>
-
-      <div class="os-lab-console" id="osLabConsole">
-        <div class="os-lab-windowbar">
-          <div class="os-lab-traffic"><i></i><i></i><i></i></div>
-          <div class="os-lab-window-title"><span class="os-lab-live-dot"></span> ARLO OS · Interactive Preview</div>
-          <div class="os-lab-window-meta"><span id="labClock">09:41</span><span>●</span><button type="button" id="labControlToggle" aria-label="Open control center">◒</button></div>
-        </div>
-
-        <div class="os-lab-desktop" id="osLabDesktop">
-          <div class="os-lab-wallpaper" id="osLabWallpaper"></div>
-          <div class="os-lab-noise"></div>
-          <div class="os-lab-topline">
-            <strong>ARLO OS</strong>
-            <button type="button" data-lab-menu="workspace">Workspace</button>
-            <button type="button" data-lab-menu="apps">Apps</button>
-            <button type="button" data-lab-menu="view">View</button>
-            <div class="os-lab-topright"><span>⌁</span><span>Wi‑Fi</span><span>100%</span></div>
+    <section class="edition-characters" id="edition-characters" aria-labelledby="edition-characters-title">
+      <header class="edition-characters__header">
+        <div class="showcase-kicker"><span class="status-dot"></span>THE WORLDS OF ARLO OS</div>
+        <div class="edition-characters__heading-row">
+          <div class="edition-characters__intro">
+            <h2 id="edition-characters-title">Meet the <em>editions.</em></h2>
+            <p>Explore the characters and artwork behind the One Piece and ShowSpeed editions.</p>
           </div>
-
-          <div class="os-lab-space-label"><span id="labSpaceLabel">SPACE 01</span><b id="labSpaceTitle">Command Center</b></div>
-
-          <div class="lab-window lab-window-main" data-lab-window="browser" style="--x:9%;--y:18%;--r:-1.2deg;">
-            <div class="lab-window-header"><div class="lab-window-traffic"><i></i><i></i><i></i></div><strong>ARLO Browser</strong><span>⌘K</span></div>
-            <div class="lab-browser-toolbar"><button type="button">‹</button><button type="button">›</button><div>https://arlo-os.local/explore</div><button type="button">↗</button></div>
-            <div class="lab-browser-body">
-              <div class="lab-browser-hero"><span>OS EXPERIENCE</span><strong>Spatial computing,<br>without the friction.</strong><p>Switch spaces. Launch tools. Keep your flow.</p><button type="button" data-lab-action="focus">Enter Focus Mode ↗</button></div>
-              <div class="lab-browser-cards"><div><span>01</span><b>Workspace</b><small>Organize your day</small></div><div><span>02</span><b>AI Studio</b><small>Build with intelligence</small></div><div><span>03</span><b>Control</b><small>Everything at a glance</small></div></div>
-            </div>
-          </div>
-
-          <div class="lab-window lab-window-terminal" data-lab-window="terminal" style="--x:57%;--y:12%;--r:1.3deg;">
-            <div class="lab-window-header"><div class="lab-window-traffic"><i></i><i></i><i></i></div><strong>Terminal</strong><span>zsh</span></div>
-            <div class="lab-terminal-body"><p><b>arlo@desktop</b> <span>~</span> $ neofetch</p>            <p class="terminal-dim">ARLO OS  ·  Cross-platform</p><p class="terminal-dim">Runtime    Electron</p><p class="terminal-dim">Workspace  Your desktop</p><p class="terminal-dim">Assistant  Ghost AI</p><p><b>arlo@desktop</b> <span>~</span> $ <i class="terminal-caret"></i></p></div>
-          </div>
-
-          <div class="lab-window lab-window-notes" data-lab-window="notes" style="--x:63%;--y:55%;--r:-.8deg;">
-            <div class="lab-window-header"><div class="lab-window-traffic"><i></i><i></i><i></i></div><strong>Quick Notes</strong><span>Today</span></div>
-            <div class="lab-notes-body"><div class="lab-note-pin">✦</div><h3>Build something remarkable.</h3><p>Ideas, tasks and moments stay inside one calm workspace.</p><div class="lab-note-line"></div><div class="lab-note-line short"></div></div>
-          </div>
-
-          <div class="lab-control-center" id="labControlCenter" aria-hidden="true">
-            <div class="lab-cc-head"><span>CONTROL CENTER</span><button type="button" id="labControlClose">×</button></div>
-            <div class="lab-cc-grid">
-              <button type="button" class="lab-toggle active" data-toggle="wifi"><b>⌁</b><span>Wi‑Fi</span><small>Connected</small></button>
-              <button type="button" class="lab-toggle active" data-toggle="focus"><b>◐</b><span>Focus</span><small>On</small></button>
-              <button type="button" class="lab-toggle" data-toggle="air"><b>✈</b><span>Airplane</span><small>Off</small></button>
-              <button type="button" class="lab-toggle" data-toggle="dark"><b>◑</b><span>Dark Mode</span><small>On</small></button>
-            </div>
-            <div class="lab-slider"><span>Brightness</span><input id="labBrightness" type="range" min="45" max="100" value="82" aria-label="Brightness"></div>
-            <div class="lab-slider"><span>Depth</span><input id="labDepth" type="range" min="0" max="100" value="68" aria-label="Depth"></div>
-          </div>
-
-          <div class="lab-command" id="labCommand" aria-hidden="true">
-            <div class="lab-command-box">
-              <span class="lab-command-icon">⌕</span><input id="labCommandInput" type="text" autocomplete="off" placeholder="Search apps, spaces, actions…" aria-label="Command palette search"><kbd>ESC</kbd>
-            </div>
-            <div class="lab-command-results" id="labCommandResults"></div>
-          </div>
-
-          <div class="lab-toast" id="labToast" role="status" aria-live="polite"></div>
-
-          <div class="lab-dock" id="labDock">
-            <button type="button" class="lab-dock-icon active" data-open="browser" aria-label="Open Browser"><span>◉</span><small>Browser</small></button>
-            <button type="button" class="lab-dock-icon" data-open="terminal" aria-label="Open Terminal"><span>⌘</span><small>Terminal</small></button>
-            <button type="button" class="lab-dock-icon" data-open="notes" aria-label="Open Notes"><span>✎</span><small>Notes</small></button>
-            <button type="button" class="lab-dock-icon" data-lab-action="focus" aria-label="Focus mode"><span>◒</span><small>Focus</small></button>
-            <span class="lab-dock-divider"></span>
-            <button type="button" class="lab-dock-icon" data-lab-action="wallpaper" aria-label="Change wallpaper"><span>✦</span><small>Wallpaper</small></button>
-            <button type="button" class="lab-dock-icon" data-lab-action="command" aria-label="Open command palette"><span>⌕</span><small>Search</small></button>
+          <div class="edition-characters__filters" role="group" aria-label="Filter character editions">
+            <button type="button" data-edition-filter="all" aria-pressed="true">All <span>20</span></button>
+            <button type="button" data-edition-filter="one-piece" aria-pressed="false">One Piece <span>16</span></button>
+            <button type="button" data-edition-filter="showspeed" aria-pressed="false">IShowSpeed <span>4</span></button>
           </div>
         </div>
+        <p class="edition-characters__status" id="edition-characters-status" aria-live="polite">Showing all 20 characters</p>
+      </header>
 
-        <div class="os-lab-footer">
-          <div class="lab-spaces" id="labSpaces">
-            <button type="button" class="active" data-space="1"><span>01</span><b>Command</b></button>
-            <button type="button" data-space="2"><span>02</span><b>Creative</b></button>
-            <button type="button" data-space="3"><span>03</span><b>Developer</b></button>
-          </div>
-          <div class="lab-footer-hint"><span class="lab-key-dot"></span> Interactive preview · every control is live</div>
-        </div>
+      <div class="edition-characters__grid">
+        <article class="edition-character-card" data-edition-card data-edition="one-piece" style="--card-index:0">
+          <div class="edition-character-card__art"><img src="./images/one-piece-luffy-gear-5.png" alt="Monkey D. Luffy in Gear 5, ARLO OS One Piece edition" loading="lazy" decoding="async"></div>
+          <div class="edition-character-card__meta"><span>ONE PIECE EDITION</span><h3>Monkey D. Luffy <small>Gear 5</small></h3></div>
+        </article>
+        <article class="edition-character-card" data-edition-card data-edition="one-piece" style="--card-index:1">
+          <div class="edition-character-card__art"><img src="./images/one-piece-luffy.png" alt="Monkey D. Luffy, ARLO OS One Piece edition" loading="lazy" decoding="async"></div>
+          <div class="edition-character-card__meta"><span>ONE PIECE EDITION</span><h3>Monkey D. Luffy</h3></div>
+        </article>
+        <article class="edition-character-card" data-edition-card data-edition="one-piece" style="--card-index:2">
+          <div class="edition-character-card__art"><img src="./images/one-piece-nami.png" alt="Nami, ARLO OS One Piece edition" loading="lazy" decoding="async"></div>
+          <div class="edition-character-card__meta"><span>ONE PIECE EDITION</span><h3>Nami</h3></div>
+        </article>
+        <article class="edition-character-card" data-edition-card data-edition="one-piece" style="--card-index:3">
+          <div class="edition-character-card__art"><img src="./images/one-piece-nico-robin.png" alt="Nico Robin, ARLO OS One Piece edition" loading="lazy" decoding="async"></div>
+          <div class="edition-character-card__meta"><span>ONE PIECE EDITION</span><h3>Nico Robin</h3></div>
+        </article>
+        <article class="edition-character-card" data-edition-card data-edition="one-piece" style="--card-index:4">
+          <div class="edition-character-card__art"><img src="./images/one-piece-gear-4-boundman.png" alt="Monkey D. Luffy in Gear 4 Boundman, ARLO OS One Piece edition" loading="lazy" decoding="async"></div>
+          <div class="edition-character-card__meta"><span>ONE PIECE EDITION</span><h3>Monkey D. Luffy <small>Gear 4 · Boundman</small></h3></div>
+        </article>
+        <article class="edition-character-card" data-edition-card data-edition="one-piece" style="--card-index:5">
+          <div class="edition-character-card__art"><img src="./images/one-piece-akainu.png" alt="Akainu, ARLO OS One Piece edition" loading="lazy" decoding="async"></div>
+          <div class="edition-character-card__meta"><span>ONE PIECE EDITION</span><h3>Akainu</h3></div>
+        </article>
+        <article class="edition-character-card" data-edition-card data-edition="one-piece" style="--card-index:6">
+          <div class="edition-character-card__art"><img src="./images/one-piece-marshall-d-teach.png" alt="Marshall D. Teach, ARLO OS One Piece edition" loading="lazy" decoding="async"></div>
+          <div class="edition-character-card__meta"><span>ONE PIECE EDITION</span><h3>Marshall D. Teach</h3></div>
+        </article>
+        <article class="edition-character-card" data-edition-card data-edition="one-piece" style="--card-index:7">
+          <div class="edition-character-card__art"><img src="./images/one-piece-portgas-d-ace.png" alt="Portgas D. Ace, ARLO OS One Piece edition" loading="lazy" decoding="async"></div>
+          <div class="edition-character-card__meta"><span>ONE PIECE EDITION</span><h3>Portgas D. Ace</h3></div>
+        </article>
+        <article class="edition-character-card" data-edition-card data-edition="one-piece" style="--card-index:8">
+          <div class="edition-character-card__art"><img src="./images/one-piece-tony-tony-chopper.png" alt="Tony Tony Chopper, ARLO OS One Piece edition" loading="lazy" decoding="async"></div>
+          <div class="edition-character-card__meta"><span>ONE PIECE EDITION</span><h3>Tony Tony Chopper</h3></div>
+        </article>
+        <article class="edition-character-card" data-edition-card data-edition="one-piece" style="--card-index:9">
+          <div class="edition-character-card__art"><img src="./images/one-piece-dracule-mihawk.png" alt="Dracule Mihawk, ARLO OS One Piece edition" loading="lazy" decoding="async"></div>
+          <div class="edition-character-card__meta"><span>ONE PIECE EDITION</span><h3>Dracule Mihawk</h3></div>
+        </article>
+        <article class="edition-character-card" data-edition-card data-edition="one-piece" style="--card-index:10">
+          <div class="edition-character-card__art"><img src="./images/one-piece-sanji.png" alt="Sanji, ARLO OS One Piece edition" loading="lazy" decoding="async"></div>
+          <div class="edition-character-card__meta"><span>ONE PIECE EDITION</span><h3>Sanji</h3></div>
+        </article>
+        <article class="edition-character-card" data-edition-card data-edition="one-piece" style="--card-index:11">
+          <div class="edition-character-card__art"><img src="./images/one-piece-shanks.png" alt="Shanks, ARLO OS One Piece edition" loading="lazy" decoding="async"></div>
+          <div class="edition-character-card__meta"><span>ONE PIECE EDITION</span><h3>Shanks</h3></div>
+        </article>
+        <article class="edition-character-card" data-edition-card data-edition="one-piece" style="--card-index:12">
+          <div class="edition-character-card__art"><img src="./images/one-piece-franky.png" alt="Franky, ARLO OS One Piece edition" loading="lazy" decoding="async"></div>
+          <div class="edition-character-card__meta"><span>ONE PIECE EDITION</span><h3>Franky</h3></div>
+        </article>
+        <article class="edition-character-card" data-edition-card data-edition="one-piece" style="--card-index:13">
+          <div class="edition-character-card__art"><img src="./images/one-piece-jinbe.png" alt="Jinbe, ARLO OS One Piece edition" loading="lazy" decoding="async"></div>
+          <div class="edition-character-card__meta"><span>ONE PIECE EDITION</span><h3>Jinbe</h3></div>
+        </article>
+        <article class="edition-character-card" data-edition-card data-edition="one-piece" style="--card-index:14">
+          <div class="edition-character-card__art"><img src="./images/one-piece-roronoa-zoro.png" alt="Roronoa Zoro, ARLO OS One Piece edition" loading="lazy" decoding="async"></div>
+          <div class="edition-character-card__meta"><span>ONE PIECE EDITION</span><h3>Roronoa Zoro</h3></div>
+        </article>
+        <article class="edition-character-card" data-edition-card data-edition="one-piece" style="--card-index:15">
+          <div class="edition-character-card__art"><img src="./images/one-piece-brook.png" alt="Brook, ARLO OS One Piece edition" loading="lazy" decoding="async"></div>
+          <div class="edition-character-card__meta"><span>ONE PIECE EDITION</span><h3>Brook</h3></div>
+        </article>
+        <article class="edition-character-card" data-edition-card data-edition="showspeed" style="--card-index:16">
+          <div class="edition-character-card__art"><img src="./images/arlo-showspeed-blue-poster.png" alt="ShowSpeed blue edition ARLO OS poster" loading="lazy" decoding="async"></div>
+          <div class="edition-character-card__meta"><span>SHOWSPEED EDITION</span><h3>iShowSpeed <small>Blue Edition</small></h3></div>
+        </article>
+        <article class="edition-character-card" data-edition-card data-edition="showspeed" style="--card-index:17">
+          <div class="edition-character-card__art"><img src="./images/arlo-showspeed-anime-poster.png" alt="ShowSpeed anime edition ARLO OS poster" loading="lazy" decoding="async"></div>
+          <div class="edition-character-card__meta"><span>SHOWSPEED EDITION</span><h3>iShowSpeed <small>Anime Edition</small></h3></div>
+        </article>
+        <article class="edition-character-card" data-edition-card data-edition="showspeed" style="--card-index:18">
+          <div class="edition-character-card__art"><img src="./images/arlo-showspeed-pirate-edition.png" alt="iShowSpeed in an ARLO OS pirate-themed collaboration poster" loading="lazy" decoding="async"></div>
+          <div class="edition-character-card__meta"><span>SHOWSPEED EDITION</span><h3>iShowSpeed <small>Pirate Edition</small></h3></div>
+        </article>
+        <article class="edition-character-card" data-edition-card data-edition="showspeed" style="--card-index:19">
+          <div class="edition-character-card__art"><img src="./images/showspeed-speed-in-arlo-os-portrait.png" alt="iShowSpeed in the Speed in the ARLO OS poster" loading="lazy" decoding="async"></div>
+          <div class="edition-character-card__meta"><span>SHOWSPEED EDITION</span><h3>Speed in ARLO OS</h3></div>
+        </article>
       </div>
     </section>
 
@@ -1875,18 +1895,18 @@
         <div class="insights-stats">
           <article class="insight-stat insight-stat-primary">
             <div class="insight-stat-top"><span>COMMUNITY DOWNLOADS</span><span class="insight-stat-icon" aria-hidden="true">↓</span></div>
-            <strong class="insight-number" id="insight-download-total" data-count="1501">1501</strong>
+            <strong class="insight-number" id="insight-download-total" data-count="2227">2227</strong>
             <small>Store installs plus 1 reported download outside the Store</small>
             <div class="insight-stat-glow" aria-hidden="true"></div>
           </article>
           <article class="insight-stat">
             <div class="insight-stat-top"><span>STORE INSTALLS · LAST 30 DAYS</span><span class="insight-stat-icon" aria-hidden="true">↗</span></div>
-            <strong class="insight-number" id="insight-store-installs" data-count="1500">1500</strong>
+            <strong class="insight-number" id="insight-store-installs" data-count="2226">2226</strong>
             <small>Verified community snapshot · last 30 days</small>
           </article>
           <article class="insight-stat">
             <div class="insight-stat-top"><span>PRODUCT PAGE VIEWS · LAST 30 DAYS</span><span class="insight-stat-icon" aria-hidden="true">◉</span></div>
-            <strong class="insight-number" id="insight-page-views" data-count="1764">1764</strong>
+            <strong class="insight-number" id="insight-page-views" data-count="3189">3189</strong>
             <small>Verified community snapshot · last 30 days</small>
           </article>
         </div>
@@ -1911,22 +1931,24 @@
             <p class="insights-country-estimate-note">Country distribution reflects the verified shared snapshot; live Partner Center market data replaces it when connected.</p>
             <div class="insights-country-list" role="table" aria-label="Verified Microsoft Store installs by country snapshot" tabindex="0">
               <div class="insights-country-row insights-country-header" role="row"><span role="columnheader">COUNTRY / REGION</span><span role="columnheader">INSTALLS</span></div>
-              <div class="insights-country-row" role="row"><span role="cell">India</span><span class="insights-country-value" role="cell"><span class="insights-country-bar"><i style="--country-share:32.67%"></i></span><b>490</b><small>32.67%</small></span></div>
-              <div class="insights-country-row" role="row"><span role="cell">United Kingdom</span><span class="insights-country-value" role="cell"><span class="insights-country-bar"><i style="--country-share:18.47%"></i></span><b>277</b><small>18.47%</small></span></div>
-              <div class="insights-country-row" role="row"><span role="cell">United States</span><span class="insights-country-value" role="cell"><span class="insights-country-bar"><i style="--country-share:12.00%"></i></span><b>180</b><small>12.00%</small></span></div>
-              <div class="insights-country-row" role="row"><span role="cell">Canada</span><span class="insights-country-value" role="cell"><span class="insights-country-bar"><i style="--country-share:7.27%"></i></span><b>109</b><small>7.27%</small></span></div>
-              <div class="insights-country-row insights-country-other" role="row"><span role="cell">Other Store markets</span><span class="insights-country-value" role="cell"><span class="insights-country-bar"><i style="--country-share:4.53%"></i></span><b>68</b><small>4.53%</small></span></div>
-              <div class="insights-country-row" role="row"><span role="cell">China</span><span class="insights-country-value" role="cell"><span class="insights-country-bar"><i style="--country-share:7.53%"></i></span><b>113</b><small>7.53%</small></span></div>
-              <div class="insights-country-row" role="row"><span role="cell">New Zealand</span><span class="insights-country-value" role="cell"><span class="insights-country-bar"><i style="--country-share:3.93%"></i></span><b>59</b><small>3.93%</small></span></div>
-              <div class="insights-country-row" role="row"><span role="cell">Australia</span><span class="insights-country-value" role="cell"><span class="insights-country-bar"><i style="--country-share:3.73%"></i></span><b>56</b><small>3.73%</small></span></div>
-              <div class="insights-country-row" role="row"><span role="cell">Japan</span><span class="insights-country-value" role="cell"><span class="insights-country-bar"><i style="--country-share:3.27%"></i></span><b>49</b><small>3.27%</small></span></div>
-              <div class="insights-country-row" role="row"><span role="cell">Indonesia</span><span class="insights-country-value" role="cell"><span class="insights-country-bar"><i style="--country-share:2.67%"></i></span><b>40</b><small>2.67%</small></span></div>
-              <div class="insights-country-row insights-country-other" role="row"><span role="cell">Additional installs · market details unavailable</span><span class="insights-country-value" role="cell"><span class="insights-country-bar"><i style="--country-share:1.40%"></i></span><b>21</b><small>1.40%</small></span></div>
-              <div class="insights-country-row" role="row"><span role="cell">Vietnam</span><span class="insights-country-value" role="cell"><span class="insights-country-bar"><i style="--country-share:1.27%"></i></span><b>19</b><small>1.27%</small></span></div>
-              <div class="insights-country-row" role="row"><span role="cell">Brazil</span><span class="insights-country-value" role="cell"><span class="insights-country-bar"><i style="--country-share:0.47%"></i></span><b>7</b><small>0.47%</small></span></div>
-              <div class="insights-country-row" role="row"><span role="cell">Thailand</span><span class="insights-country-value" role="cell"><span class="insights-country-bar"><i style="--country-share:0.40%"></i></span><b>6</b><small>0.40%</small></span></div>
-              <div class="insights-country-row" role="row"><span role="cell">Spain</span><span class="insights-country-value" role="cell"><span class="insights-country-bar"><i style="--country-share:0.20%"></i></span><b>3</b><small>0.20%</small></span></div>
-              <div class="insights-country-row" role="row"><span role="cell">Egypt</span><span class="insights-country-value" role="cell"><span class="insights-country-bar"><i style="--country-share:0.20%"></i></span><b>3</b><small>0.20%</small></span></div>
+              <div class="insights-country-row" role="row"><span role="cell">India</span><span class="insights-country-value" role="cell"><span class="insights-country-bar"><i style="--country-share:26.50%"></i></span><b>590</b><small>26.50%</small></span></div>
+              <div class="insights-country-row" role="row"><span role="cell">United Kingdom</span><span class="insights-country-value" role="cell"><span class="insights-country-bar"><i style="--country-share:12.44%"></i></span><b>277</b><small>12.44%</small></span></div>
+              <div class="insights-country-row" role="row"><span role="cell">Portugal</span><span class="insights-country-value" role="cell"><span class="insights-country-bar"><i style="--country-share:9.03%"></i></span><b>201</b><small>9.03%</small></span></div>
+              <div class="insights-country-row" role="row"><span role="cell">United States</span><span class="insights-country-value" role="cell"><span class="insights-country-bar"><i style="--country-share:8.09%"></i></span><b>180</b><small>8.09%</small></span></div>
+              <div class="insights-country-row" role="row"><span role="cell">Indonesia</span><span class="insights-country-value" role="cell"><span class="insights-country-bar"><i style="--country-share:6.29%"></i></span><b>140</b><small>6.29%</small></span></div>
+              <div class="insights-country-row" role="row"><span role="cell">Russia</span><span class="insights-country-value" role="cell"><span class="insights-country-bar"><i style="--country-share:5.44%"></i></span><b>121</b><small>5.44%</small></span></div>
+              <div class="insights-country-row" role="row"><span role="cell">China</span><span class="insights-country-value" role="cell"><span class="insights-country-bar"><i style="--country-share:5.08%"></i></span><b>113</b><small>5.08%</small></span></div>
+              <div class="insights-country-row" role="row"><span role="cell">Canada</span><span class="insights-country-value" role="cell"><span class="insights-country-bar"><i style="--country-share:4.90%"></i></span><b>109</b><small>4.90%</small></span></div>
+              <div class="insights-country-row" role="row"><span role="cell">Brazil</span><span class="insights-country-value" role="cell"><span class="insights-country-bar"><i style="--country-share:4.81%"></i></span><b>107</b><small>4.81%</small></span></div>
+              <div class="insights-country-row" role="row"><span role="cell">Spain</span><span class="insights-country-value" role="cell"><span class="insights-country-bar"><i style="--country-share:4.81%"></i></span><b>107</b><small>4.81%</small></span></div>
+              <div class="insights-country-row insights-country-other" role="row"><span role="cell">Other Store markets</span><span class="insights-country-value" role="cell"><span class="insights-country-bar"><i style="--country-share:3.05%"></i></span><b>68</b><small>3.05%</small></span></div>
+              <div class="insights-country-row" role="row"><span role="cell">New Zealand</span><span class="insights-country-value" role="cell"><span class="insights-country-bar"><i style="--country-share:2.65%"></i></span><b>59</b><small>2.65%</small></span></div>
+              <div class="insights-country-row" role="row"><span role="cell">Australia</span><span class="insights-country-value" role="cell"><span class="insights-country-bar"><i style="--country-share:2.52%"></i></span><b>56</b><small>2.52%</small></span></div>
+              <div class="insights-country-row" role="row"><span role="cell">Japan</span><span class="insights-country-value" role="cell"><span class="insights-country-bar"><i style="--country-share:2.20%"></i></span><b>49</b><small>2.20%</small></span></div>
+              <div class="insights-country-row insights-country-other" role="row"><span role="cell">Additional installs · market details unavailable</span><span class="insights-country-value" role="cell"><span class="insights-country-bar"><i style="--country-share:0.94%"></i></span><b>21</b><small>0.94%</small></span></div>
+              <div class="insights-country-row" role="row"><span role="cell">Vietnam</span><span class="insights-country-value" role="cell"><span class="insights-country-bar"><i style="--country-share:0.85%"></i></span><b>19</b><small>0.85%</small></span></div>
+              <div class="insights-country-row" role="row"><span role="cell">Thailand</span><span class="insights-country-value" role="cell"><span class="insights-country-bar"><i style="--country-share:0.27%"></i></span><b>6</b><small>0.27%</small></span></div>
+              <div class="insights-country-row" role="row"><span role="cell">Egypt</span><span class="insights-country-value" role="cell"><span class="insights-country-bar"><i style="--country-share:0.13%"></i></span><b>3</b><small>0.13%</small></span></div>
               <div class="insights-country-row insights-country-other" role="row"><span role="cell">Other · outside Store report</span><span class="insights-country-value" role="cell"><span class="insights-country-bar"><i style="--country-share:0%"></i></span><b>1</b><small>not Store</small></span></div>
             </div>
           </div>
