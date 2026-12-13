@@ -5513,7 +5513,8 @@ body.arlo-pirate-theme .hero-eyebrow .status-dot {
 
 .arlo-pirate-showcase {
   position: relative;
-  width: 100%;
+  width: min(100%, 1280px);
+  margin-inline: auto;
   display: flex;
   flex-direction: column;
   padding: 0;
@@ -5524,6 +5525,7 @@ body.arlo-pirate-theme .hero-eyebrow .status-dot {
   color: #f7f7fb;
   box-shadow: 0 36px 120px rgba(0, 0, 0, .66), 0 0 60px rgba(184, 143, 77, .08);
   animation: arlo-showcase-arrive .55s cubic-bezier(.2, .8, .2, 1) both;
+  transition: border-color .3s ease, box-shadow .3s ease;
 }
 
 .arlo-pirate-showcase__edition {
@@ -5571,6 +5573,7 @@ body.arlo-pirate-theme .hero-eyebrow .status-dot {
   background:
     radial-gradient(ellipse at 50% 35%, rgba(62, 81, 80, .24), transparent 62%),
     #080d11;
+  transition: border-color .3s ease, box-shadow .3s ease;
 }
 
 .arlo-pirate-carousel__slide {
@@ -5601,6 +5604,7 @@ body.arlo-pirate-theme .hero-eyebrow .status-dot {
   width: 100%;
   height: 100%;
   object-fit: contain;
+  transition: transform .75s cubic-bezier(.2, .8, .2, 1);
 }
 
 .arlo-pirate-carousel__slide::after {
@@ -5690,6 +5694,26 @@ body.arlo-pirate-theme .hero-eyebrow .status-dot {
   width: 22px;
   border-radius: 999px;
   background: #e8c984;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .arlo-pirate-showcase:hover {
+    border-color: rgba(233, 207, 156, .38);
+    box-shadow: 0 42px 130px rgba(0, 0, 0, .7), 0 0 72px rgba(184, 143, 77, .12);
+  }
+
+  .arlo-pirate-carousel__slides:hover {
+    border-color: rgba(232, 201, 132, .3);
+    box-shadow: inset 0 0 36px rgba(232, 201, 132, .06);
+  }
+
+  .arlo-pirate-carousel__slides:hover .arlo-pirate-carousel__slide.is-active img {
+    transform: scale(1.025);
+  }
+
+  .arlo-pirate-carousel__dots button:hover {
+    background: #e8c984;
+  }
 }
 
 .arlo-pirate-carousel__actions {
@@ -6227,6 +6251,20 @@ body.arlo-pirate-theme .hero-eyebrow .status-dot {
 
   .arlo-pirate-carousel__slide.is-active {
     animation: none;
+  }
+
+  .arlo-pirate-carousel__slide img {
+    transform: none;
+    transition: none;
+  }
+
+  .arlo-pirate-carousel__slides:hover .arlo-pirate-carousel__slide.is-active img {
+    transform: none;
+  }
+
+  .arlo-pirate-showcase,
+  .arlo-pirate-carousel__slides {
+    transition: none;
   }
 
   .arlo-loading-screen__skip,

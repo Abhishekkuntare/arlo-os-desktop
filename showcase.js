@@ -621,6 +621,7 @@
 
   const cards = Array.from(section.querySelectorAll("[data-edition-card]"));
   const filters = Array.from(section.querySelectorAll("[data-edition-filter]"));
+  const gallery = section.querySelector(".edition-characters__grid");
   const status = section.querySelector("#edition-characters-status");
   const viewer = document.createElement("dialog");
   viewer.className = "edition-image-viewer";
@@ -679,7 +680,8 @@
   const summaries = {
     all: `Showing all ${cards.length} characters`,
     "one-piece": `Showing ${cards.filter(card => card.dataset.edition === "one-piece").length} One Piece characters`,
-    showspeed: `Showing ${cards.filter(card => card.dataset.edition === "showspeed").length} ShowSpeed characters`
+    showspeed: `Showing ${cards.filter(card => card.dataset.edition === "showspeed").length} ShowSpeed characters`,
+    weeknd: `Showing ${cards.filter(card => card.dataset.edition === "weeknd").length} The Weeknd artworks`
   };
 
   filters.forEach(button => {
@@ -688,6 +690,7 @@
       cards.forEach(card => {
         card.hidden = edition !== "all" && card.dataset.edition !== edition;
       });
+      if (gallery) gallery.scrollLeft = 0;
       filters.forEach(filter => {
         filter.setAttribute(
           "aria-pressed",
