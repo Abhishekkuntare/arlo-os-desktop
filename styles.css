@@ -5345,6 +5345,11 @@ body.arlo-pirate-theme .hero-eyebrow .status-dot {
   transition: opacity .5s ease, transform .7s cubic-bezier(.2, .8, .2, 1);
 }
 
+.arlo-loading-screen[hidden] {
+  display: none !important;
+  pointer-events: none !important;
+}
+
 .arlo-loading-screen[open] {
   display: grid;
   place-items: center;

@@ -6,44 +6,43 @@
 
   const loadingScreen = document.getElementById("arlo-loading-screen");
 
-  if (loadingScreen && !window.location.hash) {
+  if (loadingScreen) {
     const reducedMotion = window.matchMedia(
       "(prefers-reduced-motion: reduce)"
     );
-    const loadingScreenSeen = window.sessionStorage.getItem("arlo-loading-screen-seen");
+    let dismissTimer = 0;
+    let fadeTimer = 0;
 
-    if (!loadingScreenSeen) {
-      let dismissTimer = 0;
-      let fadeTimer = 0;
-      window.sessionStorage.setItem("arlo-loading-screen-seen", "true");
-
-      const dismissLoadingScreen = () => {
-        window.clearTimeout(dismissTimer);
-        window.clearTimeout(fadeTimer);
-        if (loadingScreen.open) {
-          loadingScreen.close();
-        }
-      };
-
-      loadingScreen.addEventListener("close", () => {
-        window.clearTimeout(dismissTimer);
-        window.clearTimeout(fadeTimer);
-      });
-
-      loadingScreen.querySelector("[data-loading-screen-skip]")?.addEventListener(
-        "click",
-        dismissLoadingScreen
-      );
-
-      loadingScreen.showModal();
-      if (reducedMotion.matches) {
-        dismissTimer = window.setTimeout(dismissLoadingScreen, 5000);
-      } else {
-        dismissTimer = window.setTimeout(() => {
-          loadingScreen.classList.add("is-leaving");
-          fadeTimer = window.setTimeout(dismissLoadingScreen, 500);
-        }, 4500);
+    const dismissLoadingScreen = () => {
+      window.clearTimeout(dismissTimer);
+      window.clearTimeout(fadeTimer);
+      if (loadingScreen.open) {
+        loadingScreen.close();
       }
+      loadingScreen.removeAttribute("open");
+      loadingScreen.hidden = true;
+    };
+
+    loadingScreen.addEventListener("close", () => {
+      window.clearTimeout(dismissTimer);
+      window.clearTimeout(fadeTimer);
+    });
+
+    loadingScreen.querySelector("[data-loading-screen-skip]")?.addEventListener(
+      "click",
+      dismissLoadingScreen
+    );
+
+    loadingScreen.hidden = false;
+    loadingScreen.removeAttribute("open");
+    loadingScreen.showModal();
+    if (reducedMotion.matches) {
+      dismissTimer = window.setTimeout(dismissLoadingScreen, 5000);
+    } else {
+      dismissTimer = window.setTimeout(() => {
+        loadingScreen.classList.add("is-leaving");
+        fadeTimer = window.setTimeout(dismissLoadingScreen, 500);
+      }, 4500);
     }
   }
 

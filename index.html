@@ -97,7 +97,7 @@
 
 <body class="arlo-pirate-theme">
 
-  <dialog class="arlo-loading-screen" id="arlo-loading-screen" aria-labelledby="arlo-loading-screen-title">
+  <dialog class="arlo-loading-screen" id="arlo-loading-screen" aria-labelledby="arlo-loading-screen-title" open>
     <div class="arlo-loading-screen__backdrop" aria-hidden="true"></div>
     <picture class="arlo-loading-screen__picture">
       <source
@@ -108,7 +108,7 @@
       <img
         class="arlo-loading-screen__poster"
         src="/images/arlo-starting-image-mobile.png"
-        alt="ARLO OS and The Weeknd promotional artwork"
+        alt="ARLO OS and Avengers Doomsday promotional artwork"
         fetchpriority="high"
       >
     </picture>
@@ -117,7 +117,7 @@
       Skip intro <span aria-hidden="true">×</span>
     </button>
     <div class="arlo-loading-screen__message">
-      <span class="arlo-loading-screen__eyebrow">ARLO OS × THE WEEKND</span>
+      <span class="arlo-loading-screen__eyebrow">ARLO OS × DOOMSDAY</span>
       <h1 id="arlo-loading-screen-title">A new era begins.</h1>
       <span class="arlo-loading-screen__status">ENTERING THE NIGHT</span>
       <div class="arlo-loading-screen__progress" aria-hidden="true">
@@ -464,15 +464,15 @@
   <div class="desktop-stage">
     <section class="arlo-pirate-showcase" aria-labelledby="arlo-pirate-showcase-title">
       <div class="arlo-pirate-showcase__topbar">
-        <span class="arlo-pirate-showcase__brand"><span>ARLO OS</span><i aria-hidden="true">×</i>THE WEEKND | ONE PIECE | SPEED</span>
-        <span class="arlo-pirate-showcase__edition">10 SLIDES · THREE EDITIONS</span>
+        <span class="arlo-pirate-showcase__brand"><span>ARLO OS</span><i aria-hidden="true">×</i>DOOMSDAY | THE WEEKND | ONE PIECE | SPEED</span>
+        <span class="arlo-pirate-showcase__edition">10 SLIDES · FOUR EDITIONS</span>
       </div>
 
       <section class="arlo-pirate-carousel" aria-label="ARLO OS featured edition highlights" aria-roledescription="carousel">
         <div class="arlo-pirate-carousel__slides" aria-live="off">
-          <article class="arlo-pirate-carousel__slide is-active" style="--slide-image: url('/images/arlo-weeknd-concert-stage.png')" role="group" aria-roledescription="slide" aria-label="1 of 10" aria-hidden="false">
-            <img src="/images/arlo-weeknd-concert-stage.png" alt="The Weeknd performing on a neon ARLO OS concert stage" fetchpriority="high">
-            <div class="arlo-pirate-carousel__caption"><span>THE WEEKND EDITION</span><h2>Turn your desktop into the main stage.</h2></div>
+          <article class="arlo-pirate-carousel__slide is-active" style="--slide-image: url('/images/arlo-doomsday-carousel.png')" role="group" aria-roledescription="slide" aria-label="1 of 10" aria-hidden="false">
+            <img src="/images/arlo-doomsday-carousel.png" alt="ARLO OS and Avengers Doomsday artwork" fetchpriority="high">
+            <div class="arlo-pirate-carousel__caption"><span>THE DOOMSDAY EDITION</span><h2>A new era of power begins.</h2></div>
           </article>
           <article class="arlo-pirate-carousel__slide" style="--slide-image: url('/images/arlo-pirate-edition-slide-1.webp')" role="group" aria-roledescription="slide" aria-label="2 of 10" aria-hidden="true">
             <img src="/images/arlo-pirate-edition-slide-1.webp" alt="The ARLO OS crew together at sunset" loading="lazy">
@@ -537,8 +537,8 @@
       <footer class="arlo-pirate-showcase__footer">
         <div class="arlo-pirate-showcase__copy">
           <span class="arlo-pirate-showcase__eyebrow">LATEST EDITION</span>
-          <h2 id="arlo-pirate-showcase-title">ARLO OS <span aria-hidden="true">×</span> THE WEEKND</h2>
-          <p>Step into the Weeknd-inspired look for your desktop.</p>
+          <h2 id="arlo-pirate-showcase-title">ARLO OS <span aria-hidden="true">×</span> DOOMSDAY</h2>
+          <p>Bring the power of Doomsday to your desktop.</p>
         </div>
         <a class="arlo-pirate-showcase__enter" href="#features">
           Explore ARLO OS <span aria-hidden="true">→</span>
@@ -834,21 +834,26 @@
         <div class="edition-characters__heading-row">
           <div class="edition-characters__intro">
             <h2 id="edition-characters-title">Meet the <em>editions.</em></h2>
-            <p>Explore the characters and artwork behind the latest Weeknd, One Piece, and ShowSpeed editions.</p>
+            <p>Explore the characters and artwork behind the latest Doomsday, Weeknd, One Piece, and ShowSpeed editions.</p>
           </div>
           <div class="edition-characters__filters" role="group" aria-label="Filter character editions">
-            <button type="button" data-edition-filter="all" aria-pressed="true">All <span>22</span></button>
+            <button type="button" data-edition-filter="all" aria-pressed="true">All <span>23</span></button>
+            <button type="button" data-edition-filter="doomsday" aria-pressed="false">Doomsday <span>1</span></button>
             <button type="button" data-edition-filter="one-piece" aria-pressed="false">One Piece <span>16</span></button>
             <button type="button" data-edition-filter="showspeed" aria-pressed="false">IShowSpeed <span>4</span></button>
             <button type="button" data-edition-filter="weeknd" aria-pressed="false">The Weeknd <span>2</span></button>
           </div>
         </div>
-        <p class="edition-characters__status" id="edition-characters-status" aria-live="polite">Showing all 22 characters</p>
+        <p class="edition-characters__status" id="edition-characters-status" aria-live="polite">Showing all 23 characters</p>
       </header>
 
       <div class="edition-characters__grid" tabindex="0" aria-label="Character and edition artwork. Scroll horizontally to explore.">
+        <article class="edition-character-card" data-edition-card data-edition="doomsday" style="--card-index:0">
+          <div class="edition-character-card__art"><img src="./images/arlo-doomsday-character.png" alt="Doctor Doom in the ARLO OS Avengers Doomsday artwork" loading="lazy" decoding="async"></div>
+          <div class="edition-character-card__meta"><span>DOOMSDAY EDITION</span><h3>Doctor Doom <small>ARLO OS × Doomsday</small></h3></div>
+        </article>
         <article class="edition-character-card" data-edition-card data-edition="weeknd" style="--card-index:0">
-          <div class="edition-character-card__art"><img src="./images/arlo-starting-image-mobile.png" alt="ARLO OS and The Weeknd yellow XO edition artwork" loading="lazy" decoding="async"></div>
+          <div class="edition-character-card__art"><img src="./images/arlo-weeknd-xo-edition.png" alt="ARLO OS and The Weeknd yellow XO edition artwork" loading="lazy" decoding="async"></div>
           <div class="edition-character-card__meta"><span>THE WEEKND EDITION</span><h3>The Weeknd <small>XO Edition</small></h3></div>
         </article>
         <article class="edition-character-card" data-edition-card data-edition="weeknd" style="--card-index:1">
