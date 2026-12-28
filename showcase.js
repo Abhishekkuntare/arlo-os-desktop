@@ -679,7 +679,7 @@
 
   const summaries = {
     all: `Showing all ${cards.length} characters`,
-    doomsday: `Showing ${cards.filter(card => card.dataset.edition === "doomsday").length} Doomsday character`,
+    jumanji: `Showing ${cards.filter(card => card.dataset.edition === "jumanji").length} Jumanji character`,
     "one-piece": `Showing ${cards.filter(card => card.dataset.edition === "one-piece").length} One Piece characters`,
     showspeed: `Showing ${cards.filter(card => card.dataset.edition === "showspeed").length} ShowSpeed characters`,
     weeknd: `Showing ${cards.filter(card => card.dataset.edition === "weeknd").length} The Weeknd artworks`
